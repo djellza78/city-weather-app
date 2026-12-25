@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CityWeatherApp</string>
+    <string name="fahrenheit_format">%.2f °F</string>
+    <string name="temperature_format">%f°C</string>
+</resources>
